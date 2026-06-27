@@ -5,6 +5,6 @@ A deep learning project implementing a **UNet architecture** for image classific
 ## Overview
 The UNet architecture, originally developed for biomedical image segmentation, is highly effective for tasks requiring precise spatial localization. This project demonstrates how to:
 - Preprocess image data for deep learning.
-- Build and train a UNet model using modern frameworks (TensorFlow/PyTorch).
+- Build and train a UNet model using modern frameworks (PyTorch).
 - Evaluate model performance on image datasets.
 
